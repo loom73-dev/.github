@@ -16,12 +16,16 @@ Not because these tools are inherently bad, but because complexity should be int
 
 ## Under the hood
 
+Loom73 is built around a small set of named modules, each with a clearly defined responsibility. The names borrow from the vocabulary of weaving and craftsmanship — reflecting an architecture designed to be understood, worked with and adapted.
+
 | Module | Responsibility |
 |---|---|
-| Beam | Core architecture |
-| Yarn | Application infrastructure |
+| Woodframe | Core architecture |
+| Beam | Database interaction |
+| Yarn | Resource handling |
 | Heddle | Request routing |
-| Ledger | Database interaction |
+| Weave | Application orchestration |
+| Ledger | User activity auditing |
 | Gauge | Request profiling |
 | Shuttle | Command-line tooling |
 | Stitch | Lightweight CSS icon library |
